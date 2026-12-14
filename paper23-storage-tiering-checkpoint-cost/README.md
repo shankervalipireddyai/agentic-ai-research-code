@@ -1,0 +1,7 @@
+# Paper 23 — When Does Tiering Pay? Retained-State and Checkpoint Cost on a Real Production Batch Trace
+
+Code: `analyze.py` (characterises the Alibaba cluster-trace-v2018 batch_task file and evaluates tiering + checkpoint policies under a clearly labelled cost model) and `figures.py` (figures from the result CSVs; PNG versions in `figures/` are generated from the same CSVs).
+
+What it does: measures duration, planned-memory footprint, and job recurrence on a real production trace, then models — it does not measure in production — three retained-state tiering policies (all-hot, age-based, frequency-aware) at 1-hour, 24-hour, and 7-day retention, and checkpoint intervals by duration class. Corpus: 14,295,731 trace records, of which 13,442,065 have a usable duration and resource plan, spanning 4,201,014 distinct jobs. No `data/` is included; the trace is public from the Alibaba clusterdata repository.
+
+Headline findings: frequency-aware tiering cuts modelled retained-state cost to 0.47 of all-hot at 1 hour and 0.38 at 24 hours, while age-based manages only 0.96 and 0.56; at 7 days the ranking reverses (age-based 0.12 vs frequency-aware 0.24). The break-even migration charge is $0.000002 to $0.004 per GB, so per-GB movement pricing reverses the savings. Only 350,048 tasks (2.6%) run 10 minutes or more; for those, Young/Daly beats a fixed hourly interval only in the two longest classes (modelled waste 8.0% vs 10.6% for 6–24-hour tasks), and mean per-instance checkpoint write time is 241 seconds.

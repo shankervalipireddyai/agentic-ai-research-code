@@ -1,0 +1,192 @@
+{
+  "trace_rows_total": 14295731,
+  "trace_rows_valid_duration_and_plan": 13442065,
+  "rows_excluded_nonpositive_duration": 791809,
+  "rows_excluded_missing_plan": 61857,
+  "distinct_jobs": 4201014,
+  "job_recurrence_quantiles": {
+    "0.5": 2.0,
+    "0.9": 7.0,
+    "0.99": 21.0
+  },
+  "jobs_with_ge10_tasks_frac": 0.062107624492562984,
+  "mean_duration_s_valid": 96.09506151026646,
+  "duration_quantiles_s_first2M_valid": {
+    "p50": 9.0,
+    "p90": 202.0,
+    "p99": 1060.0
+  },
+  "mean_size_proxy_mmu": 39.49933318057902,
+  "status_counts": {
+    "Terminated": 14059143,
+    "Running": 129354,
+    "Failed": 83276,
+    "Waiting": 23958
+  },
+  "model_parameters": {
+    "GB_PER_MMU": 256.0,
+    "prices_usd_per_GB_month": {
+      "hot": 0.023,
+      "warm": 0.0125,
+      "cold": 0.001
+    },
+    "transition_fee_per_object_usd": 5e-05,
+    "ckpt_bw_GBps": 0.5,
+    "MTBF_s": 86400.0,
+    "restart_s": 60.0,
+    "retentions_s": {
+      "1h": 3600.0,
+      "24h": 86400.0,
+      "7d": 604800.0
+    }
+  },
+  "tiering": [
+    {
+      "retention": "1h",
+      "policy": "all-hot",
+      "storage_cost_usd_model": 4815823.634175199,
+      "transfer_cost_usd_model": 0.0,
+      "total_cost_usd_model": 4815823.634175199,
+      "cold_share_of_gb_s": 0.0
+    },
+    {
+      "retention": "1h",
+      "policy": "age-based",
+      "storage_cost_usd_model": 4598751.508637824,
+      "transfer_cost_usd_model": 672.1245500000001,
+      "total_cost_usd_model": 4599423.633187824,
+      "cold_share_of_gb_s": 0.0003185332234699904,
+      "gb_moved": 135929170280.96,
+      "n_transitions": 13442491.0,
+      "breakeven_migration_usd_per_GB": 1.5969502726213647e-06,
+      "relative_total_cost": 0.9550647994142257
+    },
+    {
+      "retention": "1h",
+      "policy": "frequency-aware",
+      "storage_cost_usd_model": 2251201.135277192,
+      "transfer_cost_usd_model": 452.8344000000001,
+      "total_cost_usd_model": 2251653.969677192,
+      "cold_share_of_gb_s": 0.5567066564291512,
+      "gb_moved": 88943054343.68001,
+      "n_transitions": 9056688.0,
+      "breakeven_migration_usd_per_GB": 2.8834432523400747e-05,
+      "relative_total_cost": 0.46755324545078164
+    },
+    {
+      "retention": "24h",
+      "policy": "all-hot",
+      "storage_cost_usd_model": 104682108.98636363,
+      "transfer_cost_usd_model": 0.0,
+      "total_cost_usd_model": 104682108.98636363,
+      "cold_share_of_gb_s": 0.0
+    },
+    {
+      "retention": "24h",
+      "policy": "age-based",
+      "storage_cost_usd_model": 58637767.97748271,
+      "transfer_cost_usd_model": 1344.2065000000002,
+      "total_cost_usd_model": 58639112.18398271,
+      "cold_share_of_gb_s": 0.004526191076452528,
+      "gb_moved": 271847733283.84,
+      "n_transitions": 26884130.0,
+      "breakeven_migration_usd_per_GB": 0.00016937548256400355,
+      "relative_total_cost": 0.5601636492786107
+    },
+    {
+      "retention": "24h",
+      "policy": "frequency-aware",
+      "storage_cost_usd_model": 39538920.82683389,
+      "transfer_cost_usd_model": 672.1032500000001,
+      "total_cost_usd_model": 39539592.930083886,
+      "cold_share_of_gb_s": 0.6498499864601375,
+      "gb_moved": 135923866641.92,
+      "n_transitions": 13442065.0,
+      "breakeven_migration_usd_per_GB": 0.000479262323600196,
+      "relative_total_cost": 0.3777110846633257
+    },
+    {
+      "retention": "7d",
+      "policy": "all-hot",
+      "storage_cost_usd_model": 729931895.5391955,
+      "transfer_cost_usd_model": 0.0,
+      "total_cost_usd_model": 729931895.5391955,
+      "cold_share_of_gb_s": 0.0
+    },
+    {
+      "retention": "7d",
+      "policy": "age-based",
+      "storage_cost_usd_model": 85822541.30586672,
+      "transfer_cost_usd_model": 1344.2065000000002,
+      "total_cost_usd_model": 85823885.51236671,
+      "cold_share_of_gb_s": 0.8572355881478129,
+      "gb_moved": 271847733283.84,
+      "n_transitions": 26884130.0,
+      "breakeven_migration_usd_per_GB": 0.002369375482564003,
+      "relative_total_cost": 0.11757793574559337
+    },
+    {
+      "retention": "7d",
+      "policy": "frequency-aware",
+      "storage_cost_usd_model": 174785111.1510579,
+      "transfer_cost_usd_model": 672.1032500000001,
+      "total_cost_usd_model": 174785783.2543079,
+      "cold_share_of_gb_s": 0.653697451206853,
+      "gb_moved": 135923866641.92,
+      "n_transitions": 13442065.0,
+      "breakeven_migration_usd_per_GB": 0.004084248028719085,
+      "relative_total_cost": 0.23945491945545808
+    }
+  ],
+  "checkpoint": [
+    {
+      "duration_class": "600-3600s",
+      "n_tasks": 327418,
+      "instance_weight": 135363660.0,
+      "mean_write_time_s": 241.12630087454787,
+      "mean_young_daly_tau_s": 621.7478847328643,
+      "waste_young_daly": 0.4786971560462603,
+      "waste_fixed_60": 4.019813347909131,
+      "waste_fixed_300": 0.8061848918040485,
+      "waste_fixed_900": 0.2738208898606087,
+      "waste_fixed_3600": 0.08850730579848551
+    },
+    {
+      "duration_class": "3600-21600s",
+      "n_tasks": 19867,
+      "instance_weight": 13514300.0,
+      "mean_write_time_s": 274.83075253916223,
+      "mean_young_daly_tau_s": 3205.260855728584,
+      "waste_young_daly": 0.1174127112223733,
+      "waste_fixed_60": 4.581554208986037,
+      "waste_fixed_300": 0.9185330640194297,
+      "waste_fixed_900": 0.3112702805990691,
+      "waste_fixed_3600": 0.09786965348310063
+    },
+    {
+      "duration_class": "21600-86400s",
+      "n_tasks": 2352,
+      "instance_weight": 593483.0,
+      "mean_write_time_s": 303.90679241022906,
+      "mean_young_daly_tau_s": 6725.55490902646,
+      "waste_young_daly": 0.08041428736355449,
+      "waste_fixed_60": 5.066154873503818,
+      "waste_fixed_300": 1.0154531969229859,
+      "waste_fixed_900": 0.34357699156692123,
+      "waste_fixed_3600": 0.10594633122506365
+    },
+    {
+      "duration_class": ">86400s",
+      "n_tasks": 411,
+      "instance_weight": 35631.0,
+      "mean_write_time_s": 272.8860419297802,
+      "mean_young_daly_tau_s": 6716.727524096917,
+      "waste_young_daly": 0.07843434634371432,
+      "waste_fixed_60": 4.549142365496337,
+      "waste_fixed_300": 0.9120506953214897,
+      "waste_fixed_900": 0.30910949103308916,
+      "waste_fixed_3600": 0.0973294560916056
+    }
+  ],
+  "wall_s": 185.115736246109
+}
