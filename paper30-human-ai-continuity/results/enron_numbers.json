@@ -1,0 +1,11 @@
+{
+  "corpus_messages_total": 517401,
+  "messages_in_analysed_threads": 222253,
+  "threads_analysed": 19880,
+  "owner_accuracy_full_history": 0.24386317907444668,
+  "owner_accuracy_summary_only": 0.13682092555331993,
+  "term_recovery_full_history": 0.9328630114017438,
+  "term_recovery_summary_only": 0.588117035546613,
+  "mean_thread_length": 11.154325955734407,
+  "runtime_seconds": 31.2
+}

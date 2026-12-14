@@ -1,0 +1,22 @@
+{
+  "dataset_total_transactions": 590540,
+  "train_transactions": 413378,
+  "queue_transactions": 177162,
+  "queue_fraud": 6125,
+  "queue_fraud_rate": 0.034572876802023006,
+  "n_features": 391,
+  "transactions_scored_total": 1181080,
+  "top_rationale_features": [
+    "V258",
+    "V257",
+    "V246",
+    "V243",
+    "V244",
+    "V242",
+    "V199",
+    "V190",
+    "V201",
+    "V229"
+  ],
+  "runtime_seconds": 686.3
+}

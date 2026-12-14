@@ -1,0 +1,160 @@
+{
+  "fraud": {
+    "dataset_total_transactions": 590540,
+    "train_transactions": 413378,
+    "queue_transactions": 177162,
+    "queue_fraud": 6125,
+    "queue_fraud_rate": 0.034572876802023006,
+    "n_features": 391,
+    "transactions_scored_total": 1181080,
+    "top_rationale_features": [
+      "V258",
+      "V257",
+      "V246",
+      "V243",
+      "V244",
+      "V242",
+      "V199",
+      "V190",
+      "V201",
+      "V229"
+    ],
+    "runtime_seconds": 686.3
+  },
+  "enron": {
+    "corpus_messages_total": 517401,
+    "messages_in_analysed_threads": 222253,
+    "threads_analysed": 19880,
+    "owner_accuracy_full_history": 0.24386317907444668,
+    "owner_accuracy_summary_only": 0.13682092555331993,
+    "term_recovery_full_history": 0.9328630114017438,
+    "term_recovery_summary_only": 0.588117035546613,
+    "mean_thread_length": 11.154325955734407,
+    "runtime_seconds": 31.2
+  },
+  "handoff50": {
+    "no_handoff_baseline": {
+      "n_items": 177162.0,
+      "agreement_with_baseline": 1.0,
+      "fraud_recall": 0.4466938775510204,
+      "fraud_recall_preserved_vs_baseline": 1.0,
+      "fraud_escalated": 2736.0,
+      "fraud_total": 6125.0,
+      "fraud_cleared": 3389.0,
+      "duplicate_review_rate": 0.0,
+      "duplicate_reviews": 0.0,
+      "total_queue_steps": 191568.0,
+      "mean_steps_per_item": 1.081315406238358,
+      "handoff_fraction": 0.5
+    },
+    "full_state": {
+      "n_items": 177162.0,
+      "agreement_with_baseline": 0.9952980887549249,
+      "fraud_recall": 0.4259591836734694,
+      "fraud_recall_preserved_vs_baseline": 0.9535818713450293,
+      "fraud_escalated": 2609.0,
+      "fraud_total": 6125.0,
+      "fraud_cleared": 3516.0,
+      "duplicate_review_rate": 0.0,
+      "duplicate_reviews": 0.0,
+      "total_queue_steps": 187102.0,
+      "mean_steps_per_item": 1.056106840067283,
+      "handoff_fraction": 0.5
+    },
+    "scores_only": {
+      "n_items": 177162.0,
+      "agreement_with_baseline": 0.9925717704699654,
+      "fraud_recall": 0.42089795918367345,
+      "fraud_recall_preserved_vs_baseline": 0.942251461988304,
+      "fraud_escalated": 2578.0,
+      "fraud_total": 6125.0,
+      "fraud_cleared": 3547.0,
+      "duplicate_review_rate": 0.020783237940416116,
+      "duplicate_reviews": 3682.0,
+      "total_queue_steps": 190784.0,
+      "mean_steps_per_item": 1.076890078007699,
+      "handoff_fraction": 0.5
+    },
+    "no_state": {
+      "n_items": 177162.0,
+      "agreement_with_baseline": 0.9920129598898184,
+      "fraud_recall": 0.4156734693877551,
+      "fraud_recall_preserved_vs_baseline": 0.9305555555555556,
+      "fraud_escalated": 2546.0,
+      "fraud_total": 6125.0,
+      "fraud_cleared": 3579.0,
+      "duplicate_review_rate": 0.5,
+      "duplicate_reviews": 88581.0,
+      "total_queue_steps": 272196.0,
+      "mean_steps_per_item": 1.536424289633217,
+      "handoff_fraction": 0.5
+    }
+  },
+  "handoff25": {
+    "no_handoff_baseline": {
+      "n_items": 177162.0,
+      "agreement_with_baseline": 1.0,
+      "fraud_recall": 0.4466938775510204,
+      "fraud_recall_preserved_vs_baseline": 1.0,
+      "fraud_escalated": 2736.0,
+      "fraud_total": 6125.0,
+      "fraud_cleared": 3389.0,
+      "duplicate_review_rate": 0.0,
+      "duplicate_reviews": 0.0,
+      "total_queue_steps": 191568.0,
+      "mean_steps_per_item": 1.081315406238358,
+      "handoff_fraction": 0.25
+    },
+    "full_state": {
+      "n_items": 177162.0,
+      "agreement_with_baseline": 0.9935934342579108,
+      "fraud_recall": 0.4169795918367347,
+      "fraud_recall_preserved_vs_baseline": 0.9334795321637427,
+      "fraud_escalated": 2554.0,
+      "fraud_total": 6125.0,
+      "fraud_cleared": 3571.0,
+      "duplicate_review_rate": 0.0,
+      "duplicate_reviews": 0.0,
+      "total_queue_steps": 185316.0,
+      "mean_steps_per_item": 1.046025671419379,
+      "handoff_fraction": 0.25
+    },
+    "scores_only": {
+      "n_items": 177162.0,
+      "agreement_with_baseline": 0.9922951874555491,
+      "fraud_recall": 0.4179591836734694,
+      "fraud_recall_preserved_vs_baseline": 0.9356725146198831,
+      "fraud_escalated": 2560.0,
+      "fraud_total": 6125.0,
+      "fraud_cleared": 3565.0,
+      "duplicate_review_rate": 0.010109391404477258,
+      "duplicate_reviews": 1791.0,
+      "total_queue_steps": 187107.0,
+      "mean_steps_per_item": 1.0561350628238562,
+      "handoff_fraction": 0.25
+    },
+    "no_state": {
+      "n_items": 177162.0,
+      "agreement_with_baseline": 0.9920129598898184,
+      "fraud_recall": 0.4156734693877551,
+      "fraud_recall_preserved_vs_baseline": 0.9305555555555556,
+      "fraud_escalated": 2546.0,
+      "fraud_total": 6125.0,
+      "fraud_cleared": 3579.0,
+      "duplicate_review_rate": 0.24999717772434268,
+      "duplicate_reviews": 44290.0,
+      "total_queue_steps": 227905.0,
+      "mean_steps_per_item": 1.2864214673575598,
+      "handoff_fraction": 0.25
+    }
+  },
+  "enron_proxy_validation": {
+    "sample_threads": 25,
+    "final_message_states_or_confirms_decision": 11,
+    "proxy_agreement": 0.44
+  },
+  "item_decisions_total": 1417296,
+  "real_transactions_used": 590540,
+  "real_emails_corpus": 517401,
+  "real_emails_in_threads": 222253
+}
