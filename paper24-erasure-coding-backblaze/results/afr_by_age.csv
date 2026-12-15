@@ -1,0 +1,8 @@
+age_bin_years,drive_days,failures,afr_pct,afr_lo95,afr_hi95,note
+0-1,9169404,318,1.2658,1.1305,1.4129,age from smart_9_raw power-on hours
+1-2,9259748,209,0.8238,0.7159,0.9434,age from smart_9_raw power-on hours
+2-3,9420779,154,0.5967,0.5061,0.6987,age from smart_9_raw power-on hours
+3-4,6753826,250,1.3511,1.1888,1.5294,age from smart_9_raw power-on hours
+4-5,9340290,342,1.3365,1.1986,1.4859,age from smart_9_raw power-on hours
+5-10,18532225,1226,2.4147,2.2814,2.5537,age from smart_9_raw power-on hours
+10-100,9938,0,0.0000,0.0000,13.5484,age from smart_9_raw power-on hours

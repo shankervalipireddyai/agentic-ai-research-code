@@ -1,0 +1,18 @@
+{
+  "files_processed": 181,
+  "drive_days_total": 62565487,
+  "failures_total": 2552,
+  "distinct_serials": 363548,
+  "fleet_afr_pct": 1.4888080388473601,
+  "quarters": {
+    "data_Q1_2026": {
+      "drive_days": 30597484,
+      "failures": 1030
+    },
+    "data_Q2_2026": {
+      "drive_days": 31968003,
+      "failures": 1522
+    }
+  },
+  "n_models": 83
+}

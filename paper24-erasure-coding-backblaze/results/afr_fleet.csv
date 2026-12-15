@@ -1,0 +1,4 @@
+scope,drive_days,failures,afr_pct,afr_lo95,afr_hi95,note
+fleet_all_quarters,62565487,2552,1.4888,1.4316,1.5477,distinct_serials=363548
+data_Q1_2026,30597484,1030,1.2287,1.1548,1.3061,
+data_Q2_2026,31968003,1522,1.7378,1.6516,1.8273,

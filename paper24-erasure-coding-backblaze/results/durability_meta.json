@@ -1,0 +1,17 @@
+{
+  "scenarios_afr_pct": {
+    "fleet_mean_empirical": 1.4888,
+    "fleet_ci95_upper": 1.5477,
+    "model_median_big": 1.1812,
+    "model_p75_big": 2.3412,
+    "model_p90_big": 3.3859,
+    "worst_big_model": 5.7968,
+    "paper11_assumed_1.57": 1.57
+  },
+  "worst_big_model": "HGST HUH721212ALN604",
+  "n_big_models_ge_1M_drivedays": 17,
+  "drive_tb": 16.0,
+  "fill": 0.8,
+  "fragment_mb": 64.0,
+  "model_note": "Markov birth-death MTTDL model; inputs are empirical AFRs from stage 1. Model output, not measurement."
+}
