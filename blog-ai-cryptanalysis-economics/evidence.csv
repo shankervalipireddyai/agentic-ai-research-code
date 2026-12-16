@@ -1,0 +1,13 @@
+claim,value,source,date,confidence
+HAWK-256 signing-equivalent keys recovered,In a few hours on one server,Anthropic / IACR ePrint 2026/1593 via Cisco Outshift,Jul 2026,Verified research report
+Best-known attack on 7-round AES-128,Improved; previous best from 2013,Anthropic technical report via Cisco Outshift,2026,Verified research report
+Cost per major AI cryptanalysis result,~60 hours and ~$100000 model usage,Anthropic via Cisco Outshift,2026,As reported by Anthropic
+NIST IR 8547,Deprecate RSA-2048/P-256 after 2030; disallow after 2035,NIST IR 8547 final,27 Oct 2026,Primary source
+P-256 CA key trust,Chrome/Edge intend to stop trusting 15 Mar 2027,SecurityWeek / OODAloop reporting,Dec 2026,Reported; affected algorithm not publicly identified
+Public companies in AI-fuelled wave,At least 12 (incl. American Express; Stanley Black & Decker; Fidelity National Financial; Ovintiv; Darden),Fortune analysis of securities filings,Dec 2026,Filings-based reporting
+Nestle attack,Ransomware demand reportedly $80M in cryptocurrency,Yahoo reporting,Dec 2026,Company confirmed attack; demand as reported
+US states unemployment systems attacked,At least 17,Associated Press via Yahoo,Dec 2026,Wire reporting
+One hacker with AI agents,100+ company sites compromised incl. Deere; SharkNinja; Cummins,Reuters,Oct 2026,Wire reporting
+Palo Alto Networks responders,300-400 responders working 80-hour weeks,Fortune,Dec 2026,CEO statement as reported
+Cisco incident volume,October volume more than double 2026 average,Investing.com,Oct 2026,As reported
+IR firm survey,Breaches up 30% to 100% YoY among many of 16 firms surveyed,Reuters via Investing.com,2026,Survey reporting
